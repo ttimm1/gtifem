@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:19:25Z",
+ "updated": "2026-12-11T11:14:19Z",
  "source": "https://gtifem.ru/dekanat/raspisanie/",
  "groups": [
   {
@@ -143,7 +143,7 @@
    "program": "Бакалавриат",
    "speciality": "Реклама",
    "course": 4,
-   "days": 80,
+   "days": 81,
    "months": [
     "сентябрь",
     "октябрь",
@@ -443,14 +443,14 @@
    "program": "Бакалавриат",
    "speciality": "Управление персоналом",
    "course": 3,
-   "days": 70,
+   "days": 68,
    "months": [
     "сентябрь",
     "октябрь",
     "ноябрь",
     "декабрь"
    ],
-   "lessons": 223
+   "lessons": 220
   },
   {
    "id": "6371",
@@ -614,7 +614,7 @@
     "ноябрь",
     "декабрь"
    ],
-   "lessons": 235
+   "lessons": 236
   },
   {
    "id": "6591",
