@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:32:25Z",
+ "updated": "2026-12-22T04:30:11Z",
  "source": "https://gtifem.ru/dekanat/raspisanie/",
  "groups": [
   {
@@ -536,7 +536,7 @@
    "program": "Бакалавриат",
    "speciality": "Бизнес информатика",
    "course": 2,
-   "days": 91,
+   "days": 90,
    "months": [
     "сентябрь",
     "октябрь",
@@ -624,7 +624,7 @@
     "декабрь",
     "январь"
    ],
-   "lessons": 243
+   "lessons": 245
   },
   {
    "id": "6501",
