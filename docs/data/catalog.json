@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:29:13Z",
+ "updated": "2026-12-26T10:10:47Z",
  "source": "https://gtifem.ru/dekanat/raspisanie/",
  "groups": [
   {
@@ -672,6 +672,21 @@
     "январь"
    ],
    "lessons": 220
+  },
+  {
+   "id": "4502",
+   "name": "4502",
+   "program": "СПО",
+   "speciality": "Технологи",
+   "course": 2,
+   "days": 35,
+   "months": [
+    "сентябрь",
+    "октябрь",
+    "ноябрь",
+    "декабрь"
+   ],
+   "lessons": 35
   }
  ]
 }
